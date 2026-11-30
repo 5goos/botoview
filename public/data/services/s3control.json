@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.14",
+    "t": "DIRECTORY USER and DIRECTORY GROUP grantees in S3 Access Grants now accept usernames and group names in addition to the user and group IDs provided by AWS IAM Identity Center. This release also adds the ATTRIBUTE grantee type, so you can grant access based on identity provider runtime claims."
+  },
+  {
     "v": "1.44.5",
     "t": "Adds support for S3 Intelligent Tiering Access Tier and publishing to AWS Billing and Cost Management in S3 Storage Lens"
   },

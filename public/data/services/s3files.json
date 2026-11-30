@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.14",
+    "t": "Amazon S3 file systems supports mounting from outside your virtual private cloud (VPC)."
+  },
+  {
     "v": "1.43.116",
     "t": "S3 Files adds support for the \"Misconfigured\" file system status."
   },

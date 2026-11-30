@@ -1,0 +1,6 @@
+[
+  {
+    "v": "1.44.14",
+    "t": "Initial release of Cloud Extensions. Cloud Extensions extends AWS service capabilities by running logic that AWS builds and maintains directly in your compute environments. See documentation for more information."
+  }
+]

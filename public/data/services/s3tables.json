@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.14",
+    "t": "Adds support for S3 Tables metrics in S3 Storage Lens and adds support for direct streaming ingestion with PutRows"
+  },
+  {
     "v": "1.44.7",
     "t": "Adds support for disassociating replica tables in S3 Tables replication with the new DisassociateTableReplication API, which promotes a read-only replica table to a standalone table."
   },

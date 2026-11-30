@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.14",
+    "t": "Amazon EFS file systems supports mounting from outside your virtual private cloud (VPC)."
+  },
+  {
     "v": "1.43.23",
     "t": "Adding new BDD representation of endpoint ruleset"
   },

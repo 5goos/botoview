@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.14",
+    "t": "This release adds APIs to support Virtual Edge Network and Transit Gateway SSE connect attachment integration"
+  },
+  {
     "v": "1.44.8",
     "t": "This release adds documentation for the T9g instance family to the EC2 ModifyDefaultCreditSpecification and GetDefaultCreditSpecification APIs, adds the disable-complete state for IPAM routing policy registrations, and adds Network Firewall automated Internet firewall API changes."
   },

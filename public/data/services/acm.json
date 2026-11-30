@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.14",
+    "t": "AWS Certificate Manager (ACM) now offers ACM plans, Essentials and Pro. With Certificate inventory for organizations and Certificate actions for organizations, you can view and manage certificates across your AWS organization."
+  },
+  {
     "v": "1.44.7",
     "t": "AWS Certificate Manager now supports the ability to issue certificates from the Amazon N2 certificate authorities (CAs), an Amazon-operated CA hierarchy."
   },

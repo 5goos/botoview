@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.14",
+    "t": "Amazon CloudWatch Omni adds SLOs, agent and application evaluation experiments, and lookup tables. It also introduces a preview of Observations for anomaly monitoring, in-service feedback, and an operation to create the IAM roles required before setting up a space in an organization member account."
+  },
+  {
     "v": "1.44.10",
     "t": "Release of the new integration type in CreateIntegration API - Used to add Microsoft Azure resources to the Amazon CloudWatch Omni context graph through an AWS Config connector for your Azure tenant."
   },

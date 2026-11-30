@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.14",
+    "t": "Added support for EMR system tables, which automatically capture your usage data in Amazon S3 Tables, making it available for observability, usage analysis, and audit use cases."
+  },
+  {
     "v": "1.43.124",
     "t": "Added StepAdditionalInfo on DescribeStep and ListSteps to surface YARN application IDs for steps."
   },

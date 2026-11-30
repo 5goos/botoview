@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.14",
+    "t": "This release adds Amazon VPC SSE connect, which connects your AWS Transit Gateway or AWS Cloud WAN network to a Security Service Edge (SSE) provider. Use the new SSE connect operations to create and manage SSE connects and their attachments."
+  },
+  {
     "v": "1.44.5",
     "t": "Adds support for Multipath Resilience change values to be delivered when reviewing a core network change set."
   },
