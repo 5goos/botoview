@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.16",
+    "t": "Adds support for the gp3a and io2a EBS volume types in launch configuration templates and launch configuration defaults."
+  },
+  {
     "v": "1.44.5",
     "t": "AWS Transform adds Express Migration for MAP, remote source actions, per-server default launch settings, F5 BIG-IP to Elastic Load Balancing migration, AWS Outposts support, greenfield network design, and replication of volumes up to 64 TB."
   },

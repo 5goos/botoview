@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.16",
+    "t": "AWS Elastic Disaster Recovery now supports Amazon EC2 source servers with Amazon EBS Multi-AZ volumes. After the volumes fail over to a standby instance in another Availability Zone, the same source server keeps replicating. DescribeSourceServers returns the new multiAzEnabledType field."
+  },
+  {
     "v": "1.43.115",
     "t": "Documentation update release for AWS service"
   },

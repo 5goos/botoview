@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.15",
+    "t": "Amazon Bedrock AgentCore payments now supports traditional commerce. Your shopping agent or app can take buyer-approved payments through your own Payment Service Provider, with AgentCore handling credentials, buyer approval, and the audit trail."
+  },
+  {
     "v": "1.44.11",
     "t": "Adds the optional userLocation parameter to InvokeWebSearch. Specify a two-letter ISO 3166-1 alpha-2 country code to refine web search results for that country. InvokeWebSearch also accepts search queries in languages other than English."
   },

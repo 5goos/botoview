@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.15",
+    "t": "Adding support for Context reuse"
+  },
+  {
     "v": "1.44.3",
     "t": "Amazon Q in Connect now supports additional message template attributes. You can personalize message templates using case fields, Amazon Connect Customer Profiles calculated attributes, and product recommendations."
   },

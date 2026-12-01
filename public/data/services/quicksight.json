@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.15",
+    "t": "This release adds Kiro identity propagation support for AWS Quick customers using IAM Identity Center"
+  },
+  {
     "v": "1.44.9",
     "t": "Quicksight public SDK release for November 20"
   },

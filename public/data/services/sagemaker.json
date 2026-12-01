@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.15",
+    "t": "Amazon SageMaker Studio - UI-based, evaluation-driven model optimization platform"
+  },
+  {
     "v": "1.44.9",
     "t": "Amazon SageMaker AI adds APIs to view capacity reservations and their usage."
   },

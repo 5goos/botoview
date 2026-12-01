@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.15",
+    "t": "ECR Pull Through Cache Support for ECR Public release"
+  },
+  {
     "v": "1.44.5",
     "t": "Adds a new image scan status for images that exceed the maximum size supported by Amazon ECR enhanced scanning."
   },

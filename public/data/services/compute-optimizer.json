@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.16",
+    "t": "This release adds Amazon EBS gp3a and io2a volume types to Compute Optimizer EBS volume and idle recommendations, and adds the VolumeConsumedBytes utilization metric to EBS recommendation and export APIs."
+  },
+  {
     "v": "1.43.33",
     "t": "This release surfaces two new metrics Volume IOPS Exceeded and Volume Throughput Exceeded into EBS volume rightsizing recommendations."
   },
