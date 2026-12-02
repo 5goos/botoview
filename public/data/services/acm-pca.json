@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.17",
+    "t": "AWS Private CA adds a service-affiliated usage mode for CAs that only issues certificates to an affiliated AWS service. Today, we support AWS IAM for agents and workloads (in preview), which includes APIs to replicate a CA to multiple Regions and list CA replicas."
+  },
+  {
     "v": "1.44.1",
     "t": "This release adds Smithy RPC v2 CBOR as an additional protocol alongside the existing AWS JSON 1.1. The SDK will prioritize its most performant protocol."
   },

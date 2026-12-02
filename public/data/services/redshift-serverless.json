@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.17",
+    "t": "Added support for Amazon Redshift Serverless with express configuration. Use GetExpressConfiguration and UpdateExpressConfiguration to manage its settings, and CreateRoleAssociation, DeleteRoleAssociation, and ListRoleAssociations to grant system-defined roles."
+  },
+  {
     "v": "1.44.14",
     "t": "Added support for trusted identity propagation for IAM federation and AWS IAM Identity Center federation access path."
   },

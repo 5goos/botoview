@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.17",
+    "t": "Adds Continuum for Software Supply Chain APIs to check open source packages against known malicious packages and your own policies, and to manage those policies and their exceptions."
+  },
+  {
     "v": "1.43.118",
     "t": "Releasing Continuum for Code Vulnerabilities APIs for SDKs"
   }

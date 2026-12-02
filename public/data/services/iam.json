@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.17",
+    "t": "Adds support for agent and workload identity (preview). New APIs let you create and manage workload identity providers, workload identity templates and their attestation policies, outbound signers, and tags, and turn on organization-level resources."
+  },
+  {
     "v": "1.44.7",
     "t": "This release adds API support for configuring trusted identity propagation for IAM SAML and OpenIDConnect providers."
   },

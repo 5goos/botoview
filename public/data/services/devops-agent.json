@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.18",
+    "t": "AWS DevOps Agent adds Agent Space constellations, letting you link Agent Spaces as lead, member, dependency, or consumer so their agents can coordinate investigations across teams."
+  },
+  {
     "v": "1.44.7",
     "t": "AWS DevOps Agent adds AWS Organizations support so that agent spaces can monitor member accounts across an organizational unit."
   },

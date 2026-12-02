@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.18",
+    "t": "Adding support for AuroraPostgreSQL Integrations with S3Tables, Aurora Branching, Aurora DB Cluster Groups, and Aurora Data groups."
+  },
+  {
     "v": "1.44.13",
     "t": "Aurora PostgreSQL and Aurora MySQL now let you delete a DB cluster and all its instances in a single API call or console action, without deleting each instance first. Cluster deletion also completes faster."
   },

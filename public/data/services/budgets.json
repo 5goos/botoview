@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.17",
+    "t": "AI Cost Governance - Account-level and user-based cost budgets"
+  },
+  {
     "v": "1.43.110",
     "t": "Adds a product attribute dimension to CreateBudget and UpdateBudget, letting customers filter AWS Budgets costs by structured attributes such as Amazon Bedrock model, provider, inference type, and feature."
   },

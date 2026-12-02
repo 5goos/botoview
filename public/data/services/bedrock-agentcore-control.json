@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.17",
+    "t": "Amazon Bedrock AgentCore adds IAM for agents support in Gateway and Runtime, third-party guardrail providers in Policy, and a quarantineStatus field in Runtime."
+  },
+  {
     "v": "1.44.15",
     "t": "Amazon Bedrock AgentCore payments now supports traditional commerce. Your shopping agent or app can take buyer-approved payments through your own Payment Service Provider, with AgentCore handling credentials, buyer approval, and the audit trail. The CPU configurations for Runtime now have x86"
   },
