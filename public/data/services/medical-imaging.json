@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.19",
+    "t": "Documentation update release for AWS service"
+  },
+  {
     "v": "1.43.4",
     "t": "Add support for DICOM Json Metadata Override features in startDICOMImportJob API"
   },

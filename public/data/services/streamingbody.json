@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.19",
+    "t": "Use byte counts instead of element counts in ``StreamingBody.readinto`` and ``StreamingChecksumBody.readinto``. Fixes `#3869 <https://github.com/boto/botocore/issues/3869>`__"
+  },
+  {
     "v": "1.26.4",
     "t": "Allow StreamingBody to be used as a context manager"
   },

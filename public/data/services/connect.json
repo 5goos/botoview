@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.19",
+    "t": "Updating workspace visibility in docs for end customer workspace launch"
+  },
+  {
     "v": "1.44.15",
     "t": "This is the combined reInvent release for Amazon Connect."
   },

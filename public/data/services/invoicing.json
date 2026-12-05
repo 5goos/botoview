@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.19",
+    "t": "Add Zip as an AWS-supported 3rd party procurement portal."
+  },
+  {
     "v": "1.43.108",
     "t": "API and doc updates related to adding MarketplacePunchOutEnabled and MarketplacePunchOutPreference fields to ProcurementPortalPreferences related APIs"
   },

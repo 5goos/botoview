@@ -1,0 +1,6 @@
+[
+  {
+    "v": "1.44.19",
+    "t": "Fixes swapped arguments in the debug log message emitted when CSM truncates a value."
+  }
+]

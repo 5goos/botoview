@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.19",
+    "t": "Adds support for tagging AWS Wickr networks through the Wickr Admin SDK, including tag-on-create and operations to add, remove, and list resource tags."
+  },
+  {
     "v": "1.43.23",
     "t": "AWS Wickr now allows network administrators to configure a maximum session duration for non-SSO users in security groups, and display customizable consent popups to users at login for terms of use or compliance acknowledgements."
   },

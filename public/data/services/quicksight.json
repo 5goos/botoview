@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.19",
+    "t": "Adds support for new capability configurations."
+  },
+  {
     "v": "1.44.15",
     "t": "This release adds Kiro identity propagation support for AWS Quick customers using IAM Identity Center"
   },

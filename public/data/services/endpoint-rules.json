@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.19",
+    "t": "Update endpoint-rules client to latest version"
+  },
+  {
     "v": "1.44.18",
     "t": "Update endpoint-rules client to latest version"
   },

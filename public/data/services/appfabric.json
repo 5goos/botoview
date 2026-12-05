@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.19",
+    "t": "Documentation update release for AWS service"
+  },
+  {
     "v": "1.40.57",
     "t": "Update endpoint ruleset parameters casing"
   },

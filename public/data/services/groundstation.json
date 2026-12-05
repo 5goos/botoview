@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.19",
+    "t": "Documentation update release for AWS service"
+  },
+  {
     "v": "1.43.18",
     "t": "Adds support for Alpha-5 satellite number encoding in the Two-Line Element ephemeris format."
   },

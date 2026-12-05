@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.19",
+    "t": "We are changing the encryption controls for new file systems to always create encrypted file systems. Starting in December 2026, all new file systems created will be encrypted."
+  },
+  {
     "v": "1.44.14",
     "t": "Amazon EFS file systems supports mounting from outside your virtual private cloud (VPC)."
   },
