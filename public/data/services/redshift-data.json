@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.20",
+    "t": "Documentation updates for using the Amazon Redshift Data API on Amazon Redshift Serverless with express configuration"
+  },
+  {
     "v": "1.43.117",
     "t": "Add Redshift QueryUUID field to DescribeStatement response"
   },

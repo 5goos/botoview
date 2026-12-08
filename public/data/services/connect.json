@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.20",
+    "t": "Adds RegionalAccessUrl to DescribeInstance replication status summaries for Amazon Connect Global Resiliency instances."
+  },
+  {
     "v": "1.44.19",
     "t": "Updating workspace visibility in docs for end customer workspace launch"
   },

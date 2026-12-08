@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.20",
+    "t": "SageMaker Training Plans can now be used with multiple SageMaker resource types"
+  },
+  {
     "v": "1.44.15",
     "t": "Amazon SageMaker Studio - UI-based, evaluation-driven model optimization platform"
   },

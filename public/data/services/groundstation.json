@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.20",
+    "t": "Provides ability for customers to specify signal bandwidth in their UplinkSpectrumConfig for their AntennaUplinkConfig. Added dataflowId to DescribeContact, and DescribeContactVersion API calls."
+  },
+  {
     "v": "1.44.19",
     "t": "Documentation update release for AWS service"
   },

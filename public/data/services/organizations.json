@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.20",
+    "t": "This release adds one-time passcode verification for organization invitations. It introduces the ResendOneTimePasscode API and an optional OneTimePasscode parameter for AcceptHandshake."
+  },
+  {
     "v": "1.44.3",
     "t": "Add support for policy operations on the SECURITYHUB CSPM POLICY policy type."
   },

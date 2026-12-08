@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.20",
+    "t": "Adds an optional AgenticManagementMode to agentic persona configurations, so customers can choose whether Amazon or the customer manages the agent on WorkSpaces created from them. If omitted, the persona configuration is Amazon managed."
+  },
+  {
     "v": "1.44.14",
     "t": "Amazon WorkSpaces adds agentic WorkSpaces - WorkSpaces with a built-in AI agent that you configure with models, MCP connectors, contexts, and enforced policies"
   },

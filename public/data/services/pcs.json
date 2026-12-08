@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.20",
+    "t": "Change API Reference Documentation for JobSubmitPlugin name"
+  },
+  {
     "v": "1.44.8",
     "t": "Added support for Instance Health Checks in AWS PCS."
   },
