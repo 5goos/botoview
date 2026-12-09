@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.21",
+    "t": "AWS Resilience Hub adds resilience scores for services, with configurable weights and thresholds, score history, and the score on each service. It also adds the \"Failed to complete\" test run status and a reasonCode field explaining why a test run did not pass."
+  },
+  {
     "v": "1.44.6",
     "t": "This release includes support for adding new field for the effective policy used in test runs and documentation updates."
   },

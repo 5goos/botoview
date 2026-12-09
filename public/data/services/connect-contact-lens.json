@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.21",
+    "t": "Amazon Connect Contact Lens real-time analysis now returns automated interaction summaries, interaction stage, and DTMF or voice input type for self-service IVR segments."
+  },
+  {
     "v": "1.44.5",
     "t": "Amazon Connect Customer now allows conversational analytics for voice contacts to be analyzed in more than one language. The languages detected will be present in the output."
   },

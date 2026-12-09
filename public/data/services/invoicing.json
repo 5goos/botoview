@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.21",
+    "t": "Adds the GetEinvoiceDocument operation, which returns one of your e-invoices as a document in a standard e-invoicing format, and adds the CUSTOM procurement portal option with optional contacts for procurement portal preferences."
+  },
+  {
     "v": "1.44.19",
     "t": "Add Zip as an AWS-supported 3rd party procurement portal."
   },

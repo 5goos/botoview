@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.21",
+    "t": "Validate SourceRegion as a region name before generating cross-region presigned URLs for RDS, Neptune, DocDB and EC2"
+  },
+  {
     "v": "1.8.35",
     "t": "Fix issue where some events were not fired during the presigning of a request thus not including a variety of customizations (`#1340 <https://github.com/boto/botocore/issues/1340>`__)"
   }

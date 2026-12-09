@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.21",
+    "t": "Ignore keys in a pagination StartingToken that are not input tokens of the paginator."
+  },
+  {
     "v": "1.12.170",
     "t": "Fixes a bug where pagination tokens with three consecutive underscores would result in a parsing failure. Resolves boto/boto3`#1984 <https://github.com/boto/boto3/issues/1984>`__."
   },

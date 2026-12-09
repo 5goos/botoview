@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.21",
+    "t": "Adds HiddenSpaceFeatures to StudioWebPortalSettings, letting administrators hide the remote access, space templates, and share-with-domain options in SageMaker Studio."
+  },
+  {
     "v": "1.44.20",
     "t": "SageMaker Training Plans can now be used with multiple SageMaker resource types"
   },
