@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.22",
+    "t": "Adds soccer and ice hockey as supported sports for play-by-play event clipping and fixture search. DeleteFeedPolicy can now return ConflictException."
+  },
+  {
     "v": "1.44.8",
     "t": "Adds Arabic (ara) as a supported language for subtitling transcription and custom vocabulary dictionaries."
   },

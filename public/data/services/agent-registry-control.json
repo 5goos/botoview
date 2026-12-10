@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.22",
+    "t": "Minor formatting changes, no functional difference"
+  },
+  {
     "v": "1.44.17",
     "t": "Adds QuarantineRegisteredWorkload and UnquarantineRegisteredWorkload, registry record visibility, account-scoped auto-detection, auto-detection of Amazon Quick agents, AWS DevOps Agent agent spaces and Amazon EKS deployments with workload identity template ARN, and publisher associations on records."
   },

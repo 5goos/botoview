@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.22",
+    "t": "Amazon SES Mail Manager now supports the Reply rule action. Use it in a rule set to send replies that an AWS Lambda function or an Amazon Bedrock AgentCore Harness generates. GetArchiveMessage now also returns the conversation thread of an archived message."
+  },
+  {
     "v": "1.43.41",
     "t": "This release adds Smithy RPC v2 CBOR as an additional protocol alongside the existing AWS JSON 1.0. The SDK will prioritize its most performant protocol."
   },

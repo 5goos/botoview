@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.22",
+    "t": "Updates documentation for AWS HealthLake backup and restore operations, adds a length constraint to the ProfileName parameter, and adds warnings to the TransformData documentation"
+  },
+  {
     "v": "1.43.117",
     "t": "Update the UpdateProfileWithAgent API to return a streaming response to provide more frequent updates on what the agent is doing."
   },

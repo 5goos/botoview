@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.22",
+    "t": "Minor formatting changes, no functional change"
+  },
+  {
     "v": "1.44.8",
     "t": "Adds support for the WEBBOT registry record type"
   },

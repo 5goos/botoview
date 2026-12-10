@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.22",
+    "t": "Adds additional response fields to GetFindingMetrics API to support more accurate lifecycle metrics."
+  },
+  {
     "v": "1.43.110",
     "t": "Adds support for retrieving finding-lifecycle metrics for an AWS Security Incident Response membership."
   },

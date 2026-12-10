@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.22",
+    "t": "This release updates the UpdateInstanceAttribute, DescribeInstanceAttribute, and ListInstanceAttributes APIs. You can use them to programmatically enable or disable recording of live screen monitoring sessions on the specified Amazon Connect Customer instance."
+  },
+  {
     "v": "1.44.20",
     "t": "Adds RegionalAccessUrl to DescribeInstance replication status summaries for Amazon Connect Global Resiliency instances."
   },

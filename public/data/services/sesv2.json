@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.22",
+    "t": "Amazon SES now supports message threading for conversational email. Use the new MessageThreading option in TrackingOptions of CreateConfigurationSet and UpdateConfigurationSet to add a unique Reply-To address to your emails and route replies to a Mail Manager rule set."
+  },
+  {
     "v": "1.44.6",
     "t": "This release adds support for Spillover Routing in Amazon SES."
   },
