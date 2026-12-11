@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.23",
+    "t": "Amazon Inspector adds support for AWS Lambda package and code scanning for Node.js 26.x, and code scanning for Node.js 24.x."
+  },
+  {
     "v": "1.44.8",
     "t": "This release adds runtimeReachability, runtimeReachabilityReason, and purl fields to vulnerable packages in the finding model. It also adds runtimeReachability, runtimeReachabilityReason and purlQualifier package filters for listing findings, suppression rules, and findings reports."
   },

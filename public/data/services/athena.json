@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.23",
+    "t": "Marks the AuthToken fields returned by GetSessionEndpoint and CreatePresignedNotebookUrl as sensitive, so SDKs and the AWS CLI no longer print the session token in logs or default output."
+  },
+  {
     "v": "1.44.17",
     "t": "Amazon Athena, powered by DuckDB, is now in preview. Applications can submit DuckDB queries to new or existing workgroups and get results in Apache Arrow format with the new GetQueryResultStream API. The AWS SDKs for Athena now use the REST-JSON format."
   },

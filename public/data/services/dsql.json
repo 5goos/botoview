@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.23",
+    "t": "Adds support for point-in-time recovery (PITR) in Amazon Aurora DSQL. Create a new cluster from an existing or deleted cluster at a chosen point in time within the configured retention window of 1-35 days."
+  },
+  {
     "v": "1.44.4",
     "t": "Added support for Amazon Aurora DSQL advanced monitoring metric groups, which publish detailed database metrics and logs to Amazon CloudWatch Database Insights. Adds the metricGroups parameter to CreateCluster, UpdateCluster, and GetCluster."
   },

@@ -1,5 +1,13 @@
 [
   {
+    "v": "1.44.23",
+    "t": "Always sign the request payload of unsigned-body operations when sending over a non-TLS (http) connection"
+  },
+  {
+    "v": "1.44.23",
+    "t": "Raise ``UnseekableStreamError`` instead of ``TypeError`` when signing requires hashing an unseekable stream body, and fix CRT signers raising ``TypeError`` for unseekable bodies when the payload is unsigned"
+  },
+  {
     "v": "1.43.115",
     "t": "Add W3C ``traceparent``, ``tracestate`` and ``baggage`` headers to the list of headers excluded from SigV4 signing."
   },

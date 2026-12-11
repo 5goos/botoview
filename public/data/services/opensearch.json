@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.44.23",
+    "t": "Adds APIs to create, get, list, and cancel ingestion jobs, and to create, get, list, and delete ingestion streams, for ingesting data from Amazon S3 into Amazon OpenSearch Service."
+  },
+  {
     "v": "1.44.13",
     "t": "Catalog APIs for Optimized engine domains"
   },
