@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.0",
+    "t": "Adds optional scanDuplicates, truncated, and useVendorAdvisories parameters to the ScanSbom request."
+  },
+  {
     "v": "1.42.12",
     "t": "Adds an additional OutputFormat"
   },

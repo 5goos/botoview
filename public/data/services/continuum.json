@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.0",
+    "t": "Adds support for Continuum for penetration testing in the Continuum SDK"
+  },
+  {
     "v": "1.44.17",
     "t": "Adds Continuum for Software Supply Chain APIs to check open source packages against known malicious packages and your own policies, and to manage those policies and their exceptions."
   },

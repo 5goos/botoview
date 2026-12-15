@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.0",
+    "t": "Adds support for DK (ZKA) session key derivation to the GenerateMac, VerifyMac, EncryptData and DecryptData APIs, and DK (ZKA) PAC session key derivation to the TranslatePinData API."
+  },
+  {
     "v": "1.43.101",
     "t": "Adds asymmetric key support to ReEncryptData for re-encrypting data between RSA and symmetric data encryption keys."
   },

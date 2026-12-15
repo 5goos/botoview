@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.0",
+    "t": "Documentation update release for AWS service"
+  },
+  {
     "v": "1.43.120",
     "t": "AWS License Manager now supports delegate grants for read-only visibility into license distributions. CreateGrant accepts a new GrantType (BuyerGrant or DelegateGrant) and a desired status at distribution time."
   },

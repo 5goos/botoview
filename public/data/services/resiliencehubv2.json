@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.0",
+    "t": "Adding support for custom test templates and on-demand test reports in AWS Resilience Hub."
+  },
+  {
     "v": "1.44.21",
     "t": "AWS Resilience Hub adds resilience scores for services, with configurable weights and thresholds, score history, and the score on each service. It also adds the \"Failed to complete\" test run status and a reasonCode field explaining why a test run did not pass."
   },

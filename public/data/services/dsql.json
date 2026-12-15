@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.0",
+    "t": "Update the documentation of the point-in-time recover feature."
+  },
+  {
     "v": "1.44.23",
     "t": "Adds support for point-in-time recovery (PITR) in Amazon Aurora DSQL. Create a new cluster from an existing or deleted cluster at a chosen point in time within the configured retention window of 1-35 days."
   },

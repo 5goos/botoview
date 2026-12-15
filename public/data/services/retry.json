@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.0",
+    "t": "Recalculate the ``ttl`` in the ``amz-sdk-request`` header for each retry, including retries that follow an attempt without a response."
+  },
+  {
     "v": "1.19.21",
     "t": "Fix bug where retries were attempted on any response with an \"Error\" key."
   },

@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.0",
+    "t": "Adds the PlatformVersionUpdate update type and the PreviousPlatformVersion update parameter to the Amazon EKS ListUpdates and DescribeUpdate APIs."
+  },
+  {
     "v": "1.44.22",
     "t": "Adds support for worker node Certificate Authorities (CA) cluster insights."
   },

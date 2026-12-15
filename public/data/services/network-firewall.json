@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.0",
+    "t": "Adds support for Logical Operators in Container Associations. Customer can now combine conditions with AND, OR and NOT to build more precise filters and rules."
+  },
+  {
     "v": "1.44.8",
     "t": "Adds read-only support for internet gateway firewalls, which are created and managed by AWS Network Security Manager. Adds FirewallType to firewall operations and IgwFirewallConfiguration to Firewall."
   },

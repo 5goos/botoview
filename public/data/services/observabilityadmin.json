@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.0",
+    "t": "Added new TagFieldSpecifications field support in VPCFlowLogParameters for Observability Admin Telemetry Rule for account and organization level"
+  },
+  {
     "v": "1.44.8",
     "t": "Enablement for Network Firewall and Omni Events via Observability Admin Telemetry Rule for account and organization level"
   },
