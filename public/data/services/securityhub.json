@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.1",
+    "t": "This release adds the UpdateSecurityHubV2 operation to change a  Security Hub plan, and adds the SecurityHubPlan parameter to the EnableSecurityHubV2 and DescribeSecurityHubV2 operations."
+  },
+  {
     "v": "1.44.5",
     "t": "Security Hub now supports Google Cloud. Use connector APIs to connect GCP organizations or projects and monitor their security posture. It also infers resource criticality from tags, CloudWatch metrics, and SBOM data to help you prioritize findings"
   },

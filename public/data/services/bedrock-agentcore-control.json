@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.1",
+    "t": "Adds listingFailureMode to gateway MCP configurations to skip targets that fail during list operations. Adds enableScopeDiscovery to discover the OAuth scopes that an MCP server target requires."
+  },
+  {
     "v": "1.44.17",
     "t": "Amazon Bedrock AgentCore adds IAM for agents support in Gateway and Runtime, third-party guardrail providers in Policy, and a quarantineStatus field in Runtime."
   },

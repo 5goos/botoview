@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.1",
+    "t": "Adds enableScopeDiscovery to the shared OAuth credential provider configuration. Scope discovery isn't supported for outbound authentication from a harness to a gateway."
+  },
+  {
     "v": "1.44.15",
     "t": "Amazon Bedrock AgentCore payments now supports traditional commerce. Your shopping agent or app can take buyer-approved payments through your own Payment Service Provider, with AgentCore handling credentials, buyer approval, and the audit trail."
   },

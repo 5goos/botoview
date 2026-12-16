@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.1",
+    "t": "Enablement for AWS Config Configuration Recorder via Observability Admin Telemetry Rule for account and organization level."
+  },
+  {
     "v": "1.45.0",
     "t": "Added new TagFieldSpecifications field support in VPCFlowLogParameters for Observability Admin Telemetry Rule for account and organization level"
   },

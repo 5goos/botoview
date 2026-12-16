@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.1",
+    "t": "Adds WNO (Workspace Network Optimizer) Stack Level Setting to Workspaces Applications"
+  },
+  {
     "v": "1.44.7",
     "t": "Enable stack-level WebAuthn redirection to relay passkey and security-key authentication from a WorkSpaces Applications streaming session to the user's local device."
   },

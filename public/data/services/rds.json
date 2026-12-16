@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.1",
+    "t": "Adds the KmsKeyId parameter to RestoreDbInstanceFromDbSnapshot and RestoreDbInstanceToPointInTime RDS APIs. This will allow for applicable source snapshot resources to specify a different encryption context onto the restoring target instance, independent of the original encryption context and key."
+  },
+  {
     "v": "1.44.18",
     "t": "Adding support for AuroraPostgreSQL Integrations with S3Tables, Aurora Branching, Aurora DB Cluster Groups, and Aurora Data groups."
   },

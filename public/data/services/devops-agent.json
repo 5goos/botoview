@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.1",
+    "t": "Adds notification policies. Set notificationPolicy on AssociateService or UpdateAssociation to turn off an integration's notifications or filter them by priority, triage outcome and source."
+  },
+  {
     "v": "1.44.18",
     "t": "AWS DevOps Agent adds Agent Space constellations, letting you link Agent Spaces as lead, member, dependency, or consumer so their agents can coordinate investigations across teams."
   },
