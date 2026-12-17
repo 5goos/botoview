@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.2",
+    "t": "Adds OTLP endpoint support for CloudWatch Logs subscription filters which enables users to deliver Logs and Traces stored in CloudWatch to OTLP compatible endpoints"
+  },
+  {
     "v": "1.43.125",
     "t": "Adds account-level retention policies with dry run preview and the Essentials log group class to Amazon CloudWatch Logs"
   },

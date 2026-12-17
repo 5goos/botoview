@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.2",
+    "t": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Customer can see idle worker costs shown separately from in-session costs in Usage Explorer."
+  },
+  {
     "v": "1.45.0",
     "t": "Adds support for multi-Region fleets. Service-managed fleets can launch workers in additional AWS Regions when Amazon EC2 capacity is unavailable, queues can store job attachments in those Regions, and usage statistics can be grouped by Region."
   },

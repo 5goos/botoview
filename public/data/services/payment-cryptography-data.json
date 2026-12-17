@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.2",
+    "t": "Adds a stored PIN block comparison method to VerifyPinData, which verifies a PIN by comparing the incoming encrypted PIN block with a stored encrypted PIN block. Supports ISO Format 0, 3, and 4 PIN blocks, including mixed formats."
+  },
+  {
     "v": "1.45.0",
     "t": "Adds support for DK (ZKA) session key derivation to the GenerateMac, VerifyMac, EncryptData and DecryptData APIs, and DK (ZKA) PAC session key derivation to the TranslatePinData API."
   },

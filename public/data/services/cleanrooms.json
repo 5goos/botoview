@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.2",
+    "t": "This release adds support for the CR.8X worker type for PySpark jobs (32 vCPU)."
+  },
+  {
     "v": "1.44.6",
     "t": "Adds support for populating intermediate tables with results from PySpark analysis templates."
   },

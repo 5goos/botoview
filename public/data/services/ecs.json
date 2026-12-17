@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.2",
+    "t": "Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon EBS data volume on each instance. Match storage performance to your containerized workloads, speeding up I-O-intensive apps while avoiding paying for performance you don't need."
+  },
+  {
     "v": "1.44.4",
     "t": "Amazon ECS gateway connectors now support a configurable deregistration delay (0-3600 seconds, default 300 seconds)."
   },

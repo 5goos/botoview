@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.2",
+    "t": "AWS Certificate Manager now supports the Automatic Certificate Management Environment (ACME) protocol in the AWS China (Beijing) and AWS China (Ningxia) Regions."
+  },
+  {
     "v": "1.44.14",
     "t": "AWS Certificate Manager (ACM) now offers ACM plans, Essentials and Pro. With Certificate inventory for organizations and Certificate actions for organizations, you can view and manage certificates across your AWS organization."
   },

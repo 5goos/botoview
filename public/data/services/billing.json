@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.2",
+    "t": "Adds ServiceQuotaExceededException to TagResource, returned when a resource has too many tags. Updates the ListBillingViewSegments documentation to list the supported billing view types."
+  },
+  {
     "v": "1.44.5",
     "t": "Adds the SplitCredit and TransferCredit APIs to split or transfer credits, and adds benefit level sharing for Reserved Instances and Savings Plans to GetBillingPreferences and UpdateBillingPreferences."
   },
