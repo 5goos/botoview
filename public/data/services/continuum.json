@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.3",
+    "t": "Minor model reformatting, no functional change"
+  },
+  {
     "v": "1.45.0",
     "t": "Adds support for Continuum for penetration testing in the Continuum SDK"
   },

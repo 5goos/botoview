@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.3",
+    "t": "AWS IAM Identity Center now returns DelegatedAdministrator information in the DescribeInstance response, providing the account ID of the delegated administrator registered for an organization instance."
+  },
+  {
     "v": "1.44.2",
     "t": "Adds support for Network Controls on IAM Identity Center instances. You can now require that access to your instance and AWS managed applications originate from VPC endpoints in your organization, and optionally narrow that perimeter to specific VPCs, IP ranges, or application exceptions."
   },

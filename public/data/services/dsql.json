@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.3",
+    "t": "Added support for Amazon Aurora DSQL multi-Region clusters across three Regions, with no witness Region. Adds the multiRegionEnabled parameter to multiRegionProperties in CreateCluster and UpdateCluster."
+  },
+  {
     "v": "1.45.0",
     "t": "Update the documentation of the point-in-time recover feature."
   },

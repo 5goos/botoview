@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.3",
+    "t": "Documentation update - AcquireRole returns an existing role created from the same template, or creates one if none exists."
+  },
+  {
     "v": "1.44.20",
     "t": "Updates length limits for IdentityCenterInstanceArn and IdentityStoreArn, and AWS service reference information for identity provider deletion, delegation requests, and agent and workload identity."
   },
