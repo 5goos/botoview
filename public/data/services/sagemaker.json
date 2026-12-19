@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.4",
+    "t": "Adds ClusterConfig to ComputeSpec in CreateAIRecommendationJob, so recommendations can be benchmarked on an existing SageMaker HyperPod cluster."
+  },
+  {
     "v": "1.45.2",
     "t": "Adds numeric performance targets to SageMaker AI recommendation jobs. In CreateAIRecommendationJob, set a target for latency, throughput or cost per million tokens and cap accelerators per instance type. Each recommendation reports whether it meets the target, its estimated cost and routing."
   },
