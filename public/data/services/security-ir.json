@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.6",
+    "t": "Update public SDK docs to remove internal comments."
+  },
+  {
     "v": "1.44.22",
     "t": "Adds additional response fields to GetFindingMetrics API to support more accurate lifecycle metrics."
   },

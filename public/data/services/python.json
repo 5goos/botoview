@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.6",
+    "t": "Declare support for Python 3.15"
+  },
+  {
     "v": "1.43.0",
     "t": "End of support for Python 3.9"
   },

@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.6",
+    "t": "Documentation updates for Route 53 Resolver on Outposts and DNS Firewall AutoAllowlist."
+  },
+  {
     "v": "1.44.7",
     "t": "Route 53 Resolver DNS Firewall adds the AutoAllowlist firewall rule type, which observes the domains your VPCs resolve and allows the ones you approve, and the ListFirewallRuleDomains API."
   },

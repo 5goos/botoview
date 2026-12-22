@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.6",
+    "t": "Introducing AWS Security Hub Extended Auto Deployment, which lets you set up an Extended plan partner product and deploy its security capabilities to the accounts in your organization from Security Hub, with deployment status in one place."
+  },
+  {
     "v": "1.45.1",
     "t": "This release adds the UpdateSecurityHubV2 operation to change a  Security Hub plan, and adds the SecurityHubPlan parameter to the EnableSecurityHubV2 and DescribeSecurityHubV2 operations."
   },

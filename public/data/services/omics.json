@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.6",
+    "t": "Adds the resourceDigestsUri field to GetRun, a presigned URL to a file that lists the digest of every input of a run started with parametersUri. Adds the parametersUri field to the per-run settings of StartRunBatch, so each run in a batch can read its parameters from a file in Amazon S3."
+  },
+  {
     "v": "1.45.0",
     "t": "Amazon HealthOmics adds support for task level VPC Configurations"
   },

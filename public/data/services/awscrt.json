@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.6",
+    "t": "Update awscrt version to 0.38.3"
+  },
+  {
     "v": "1.43.122",
     "t": "Update awscrt version to 0.38.0"
   },
