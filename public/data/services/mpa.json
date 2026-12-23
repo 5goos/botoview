@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.7",
+    "t": "Multi-party approval now blocks deletion of an approval team while an integrated AWS service still depends on it, and reports which service blocked the request to end customers."
+  },
+  {
     "v": "1.42.62",
     "t": "Updates to multi-party approval (MPA) service to add support for approval team baseline operations."
   },

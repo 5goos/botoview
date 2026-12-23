@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.7",
+    "t": "This release adds three new API operations (GetMpaConfiguration, PutMpaConfiguration, and DeleteMpaConfiguration) to manage multi-party approval for an AWS Organizations management account. It also makes AccountId optional in the primary email operations when multi-party approval is enabled."
+  },
+  {
     "v": "1.43.106",
     "t": "This release adds support for verifying an AWS account's primary contact phone number. SendPhoneNumberVerification sends a one-time code by SMS, VerifyPhoneNumber validates it, and GetContactInformation now returns the verification status."
   },

@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.7",
+    "t": "Deprecates the legacy Amazon Bedrock AgentCore Registry SearchRegistryRecords operation, which reached end of support on 2026-10-30. Use AWS Agent Registry instead."
+  },
+  {
     "v": "1.45.1",
     "t": "Adds enableScopeDiscovery to the shared OAuth credential provider configuration. Scope discovery isn't supported for outbound authentication from a harness to a gateway."
   },
