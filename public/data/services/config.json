@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.8",
+    "t": "Add ``tcp_keepalive_idle``, ``tcp_keepalive_interval`` and ``tcp_keepalive_count`` config options to configure TCP Keep-Alive probe timing."
+  },
+  {
     "v": "1.45.6",
     "t": "Accept request_min_compression_size_bytes values from 0 through 10485760, matching the shared AWS SDK configuration range."
   },

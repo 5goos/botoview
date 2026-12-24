@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.8",
+    "t": "This release adds the AribDynamicAudioTrack setting to AWS Elemental MediaLive audio descriptions, which updates input audio channel selection and AAC settings dynamically based on the audio mode signaled in ARIB STD-B39 VANC."
+  },
+  {
     "v": "1.44.21",
     "t": "AWS Elemental MediaLive adds motion graphics overlays for Smart crop outputs, letting you render separate HTML graphics on smart-cropped video descriptions."
   },

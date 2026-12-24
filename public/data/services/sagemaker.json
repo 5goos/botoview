@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.8",
+    "t": "Amazon SageMaker Batch Transform now supports G7 instances, powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs. They deliver highly cost-effective and powerful performance for generative AI inference."
+  },
+  {
     "v": "1.45.4",
     "t": "Adds ClusterConfig to ComputeSpec in CreateAIRecommendationJob, so recommendations can be benchmarked on an existing SageMaker HyperPod cluster."
   },

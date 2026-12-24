@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.8",
+    "t": "AWS Resilience Hub adds attributed resources to ListDependencies, the busiest resources whose DNS queries are attributed to each dependency, with the number of attributed resources per dependency and per data point."
+  },
+  {
     "v": "1.45.0",
     "t": "Adding support for custom test templates and on-demand test reports in AWS Resilience Hub."
   },

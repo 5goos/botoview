@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.8",
+    "t": "This release adds APIs that associate managed login branding and terms with multiple user pool clients and a MessageAction parameter on AdminResetUserPassword that lets administrators suppress the password-reset message so users receive a reset code only when they start password recovery themselves."
+  },
+  {
     "v": "1.44.7",
     "t": "Adds support for storing user pool app client secrets in AWS Secrets Manager and adds support OAuth Client ID Metadata Document (CIMD) which lets a client use an HTTPS URL as its client ID instead of registering in advance."
   },

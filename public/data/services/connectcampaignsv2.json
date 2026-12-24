@@ -1,5 +1,9 @@
 [
   {
+    "v": "1.45.8",
+    "t": "Amazon Connect Campaigns SDK update for task campaigns"
+  },
+  {
     "v": "1.44.3",
     "t": "Adds LastModifiedTime to DescribeCampaign and ListCampaigns responses."
   },
